@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fieldkit",
+  "version": "1.2.0",
+  "author": {
+    "name": "fieldkit"
+  },
+  "description": "Six skills for confirming requests, editing drafts, reporting progress, writing Codex goals, auditing UI colors and planning security reviews.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "fieldkit",
+        "developerName": "fieldkit",
+        "shortDescription": "Six skills you call by name",
+        "longDescription": "Invoke confirm to check a request before acting, deslop to tighten a draft, status to see what remains or write-goal to define how to verify a result. Use ui-audit to check color hierarchy and skydive-review to prepare a read-only account security review. Each skill runs only when you select it.",
+        "category": "Productivity",
+        "brandColor": "#1854C8",
+        "brandColorDark": "#83C5FF",
+        "logo": "./assets/kit.svg",
+        "composerIcon": "./assets/kit.svg",
+        "logoDark": "./assets/kit-dark.svg",
+        "composerIconDark": "./assets/kit-dark.svg",
+        "defaultPrompt": [
+          "Use $fieldkit:deslop to tighten the preceding message while keeping its meaning and tone.",
+          "Use $fieldkit:status to summarize this session and recommend the next step.",
+          "Use $fieldkit:skydive-review to prepare a security review for my email accounts and domains."
+        ]
+      }
+    }
+  }
+}

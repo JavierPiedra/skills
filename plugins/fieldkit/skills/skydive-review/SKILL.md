@@ -1,9 +1,9 @@
 ---
 name: skydive-review
-description: Prepare a personalized, read-only Skydive brief for a user's email accounts and domains, or turn a returned Skydive security report into prioritized follow-up instructions and a resumable findings table.
+description: Only when explicitly invoked, prepare a personalized, read-only Skydive brief for a user's email accounts and domains, or turn a returned Skydive security report into prioritized follow-up instructions and a resumable findings table.
 ---
 
-# Skydive account review
+# skydive-review
 
 Write instructions the user can paste into Skydive. Keep the conversation in the user's preferred language. Use the information they supply here. Do not open accounts, look up people, send the prompt, or run the review yourself.
 

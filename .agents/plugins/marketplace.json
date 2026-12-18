@@ -1,20 +1,20 @@
 {
-  "name": "blue-team-skills",
+  "name": "fieldkit-skills",
   "interface": {
-    "displayName": "Blue Team Skills"
+    "displayName": "fieldkit skills"
   },
   "plugins": [
     {
-      "name": "blue-team",
+      "name": "fieldkit",
       "source": {
         "source": "local",
-        "path": "./plugins/blue-team"
+        "path": "./plugins/fieldkit"
       },
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"
       },
-      "category": "Security"
+      "category": "Productivity"
     }
   ]
 }

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Skydive Account Review"
-  short_description: "Write a tailored account security brief for Skydive"
-  default_prompt: "Use $skydive-review to prepare a read-only Skydive review of my email accounts and domains."

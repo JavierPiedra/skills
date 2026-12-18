@@ -1,0 +1,6 @@
+interface:
+  display_name: "confirm"
+  short_description: "Confirm shared understanding before action"
+  default_prompt: "Use $fieldkit:confirm to restate my request in plain language and check that you understood it before acting."
+policy:
+  allow_implicit_invocation: false

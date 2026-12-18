@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64">
+  <title>Fieldkit blue tool case</title>
+  <path d="M21 19v-6a5 5 0 0 1 5-5h12a5 5 0 0 1 5 5v6" fill="none" stroke="#103C9B" stroke-width="6"/>
+  <rect x="4" y="16" width="56" height="41" rx="9" fill="#103C9B"/>
+  <path d="M4 25a9 9 0 0 1 9-9h38a9 9 0 0 1 9 9v7l-28 6-28-6Z" fill="#1854C8"/>
+  <path d="m4 32 28 6 28-6" fill="none" stroke="#94CEFF" stroke-width="3"/>
+  <rect x="25" y="30" width="14" height="14" rx="4" fill="#FFF"/>
+  <path d="M29 36h6" stroke="#1854C8" stroke-width="3" stroke-linecap="round"/>
+</svg>

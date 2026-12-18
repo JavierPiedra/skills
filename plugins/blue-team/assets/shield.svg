@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64">
-  <title>Blue shield with an envelope</title>
-  <path fill="#1854C8" d="M32 2 58 12v16c0 16-10 27-26 34C16 55 6 44 6 28V12Z"/>
-  <path fill="#103C9B" d="M32 2 58 12v16c0 16-10 27-26 34Z"/>
-  <rect x="15" y="18" width="34" height="24" rx="4" fill="#FFF"/>
-  <path d="m17 22 15 11 15-11" fill="none" stroke="#1854C8" stroke-width="3.5" stroke-linejoin="round"/>
-</svg>

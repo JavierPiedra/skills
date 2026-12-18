@@ -1,0 +1,6 @@
+interface:
+  display_name: "deslop"
+  short_description: "Cut filler and make decisions and evidence clear"
+  default_prompt: "Use $fieldkit:deslop to rewrite the previous message in plain language while preserving its meaning and tone."
+policy:
+  allow_implicit_invocation: false

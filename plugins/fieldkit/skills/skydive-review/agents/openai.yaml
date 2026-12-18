@@ -1,0 +1,6 @@
+interface:
+  display_name: "skydive-review"
+  short_description: "Write a tailored account security brief for Skydive"
+  default_prompt: "Use $fieldkit:skydive-review to prepare a read-only Skydive review of my email accounts and domains."
+policy:
+  allow_implicit_invocation: false
