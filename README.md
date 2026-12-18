@@ -1,6 +1,8 @@
 # fieldkit
 
-Six Codex skills for reviewing requests, drafts, work in progress, interfaces and account security. Each skill runs only when you explicitly select it or invoke it by name.
+Six skills for reviewing requests, drafts, work in progress, interfaces and account security. Each skill runs only when you explicitly select it or invoke it by name.
+
+[Download fieldkit 1.2.0 for ChatGPT](https://github.com/JavierPiedra/skills/releases/download/v1.2.0/fieldkit-1.2.0.zip) · [Install in Codex](#install-in-codex)
 
 | Skill | What it does |
 | --- | --- |
@@ -13,12 +15,20 @@ Six Codex skills for reviewing requests, drafts, work in progress, interfaces an
 
 The plugin has no account connections, scripts or background tasks. You decide what to share with Skydive and give it access separately.
 
+## Install in ChatGPT
+
+1. Download [`fieldkit-1.2.0.zip`](https://github.com/JavierPiedra/skills/releases/download/v1.2.0/fieldkit-1.2.0.zip) and keep it zipped. GitHub’s automatic “Source code” downloads contain the entire repository.
+2. On ChatGPT web, open **Plugins → Add ZIP file** and select the downloaded file.
+3. Select a skill from fieldkit and give it a task. For example, choose **confirm** and ask it to restate a request before starting.
+
+ZIP import depends on your [workspace permissions](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). To update your copy, import the latest ZIP from the [releases page](https://github.com/JavierPiedra/skills/releases).
+
 ## Install in Codex
 
-Use a [Codex CLI](https://developers.openai.com/codex/cli/) with the `codex plugin` commands. Copy this repository's HTTPS clone URL from **Code** on GitHub. Replace `REPOSITORY_URL` below with that URL.
+Use a [Codex CLI](https://developers.openai.com/codex/cli/) with the `codex plugin` commands.
 
 ```sh
-codex plugin marketplace add REPOSITORY_URL
+codex plugin marketplace add https://github.com/JavierPiedra/skills.git
 codex plugin add fieldkit@fieldkit-skills
 codex plugin list --marketplace fieldkit-skills
 ```
