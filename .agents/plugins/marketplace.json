@@ -1,0 +1,20 @@
+{
+  "name": "blue-team-skills",
+  "interface": {
+    "displayName": "Blue Team Skills"
+  },
+  "plugins": [
+    {
+      "name": "blue-team",
+      "source": {
+        "source": "local",
+        "path": "./plugins/blue-team"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Security"
+    }
+  ]
+}
