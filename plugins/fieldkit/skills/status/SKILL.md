@@ -25,6 +25,8 @@ For a single session, lead with the person's name when known and the actual link
 
 For a manager, add **Session** and **Goal** columns to the same table. Give each unfinished task its own row when it needs a different action. Keep unrelated work out of the report.
 
+For every pending item, include enough context for a reader with no project background to understand the issue, the verified outcome, and the concrete next step, without opening another session. State the owner and any decision needed when known.
+
 End with **one recommended next step** across the report and a short reason for doing it first. If it requires the user's approval, ask them directly and name the exact action and target. If someone else can take the next step, name them. If no action is needed, say so.
 
 ## Apply the anti-slop filter
