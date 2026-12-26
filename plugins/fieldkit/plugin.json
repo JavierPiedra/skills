@@ -5,14 +5,14 @@
   "author": {
     "name": "fieldkit"
   },
-  "description": "Six skills for confirming requests, editing drafts, reporting progress, writing Codex goals, auditing UI colors and planning security reviews.",
+  "description": "Seven skills for confirming requests, editing drafts, reporting progress, writing Codex goals, auditing UI colors, planning security reviews and saving session notes.",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "fieldkit",
         "developerName": "fieldkit",
-        "shortDescription": "Six skills you call by name",
-        "longDescription": "Invoke confirm to check a request before acting, deslop to tighten a draft, status to see what remains or write-goal to define how to verify a result. Use ui-audit to check color hierarchy and skydive-review to prepare a read-only account security review. Each skill runs only when you select it.",
+        "shortDescription": "Seven skills you call by name",
+        "longDescription": "Invoke confirm to check a request before acting, deslop to tighten a draft, status to see what remains or write-goal to define how to verify a result. Use ui-audit to check color hierarchy and skydive-review to prepare a read-only account security review. Use post-it to save your next action and remaining steps in macOS Stickies. Each skill runs only when you select it.",
         "category": "Productivity",
         "brandColor": "#1854C8",
         "brandColorDark": "#83C5FF",
