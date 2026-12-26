@@ -1,9 +1,9 @@
 ---
-name: post-it
+name: postit
 description: Create or update a user-authored note for the current Codex or Claude session in macOS Stickies. Explicit invocation only.
 ---
 
-# Post-it
+# Postit
 
 Keep the user's next personal action and remaining steps visible outside the conversation, so they can return without reconstructing their original intent.
 
