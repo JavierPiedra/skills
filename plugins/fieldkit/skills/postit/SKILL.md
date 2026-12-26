@@ -1,6 +1,6 @@
 ---
 name: postit
-description: Create or update a user-authored session note as a persistent text file, attach it to Codex Sources, and optionally import it into macOS Stickies. Explicit invocation only.
+description: Create or update a user-authored session note as a persistent text file, attach it to Codex Sources, and import it into macOS Stickies. Explicit invocation only.
 ---
 
 # Postit
@@ -17,7 +17,7 @@ Keep the user's next personal action and remaining steps available independently
 
 In Codex, attach that existing file through the current session's **Sources → Attach Files** interface or an available supported source-attachment tool. Do not send another chat message to attach it. Inspect Sources first; if the same file is already attached, reuse it. Verify that the source opens the current file and its latest contents. If attachment creates a separate copy or cannot be refreshed without duplicates, keep the original file as authoritative and tell the user what could not be updated. Do not remove unrelated sources or attach the same file repeatedly.
 
-If the user asks to display the note in Stickies, use its **File → Import Text** command to import the saved file through native macOS computer use. Do not type the note into a blank Sticky or edit its internal database. Imported notes are a presentation of the file, not a second authoritative copy. Before importing, check for an existing note for the same session; do not create a duplicate. If the existing view cannot be refreshed safely, report that limitation. Verify the imported text is visible before confirming.
+On macOS, use Stickies' **File → Import Text** command to import the saved file through native computer use immediately after saving it. Leave the note visible. Do this by default unless the user explicitly asks not to show it. Do not type the note into a blank Sticky or edit its internal database. Imported notes are a presentation of the file, not a second authoritative copy. Before importing, check for an existing note for the same session; do not create a duplicate. If the existing view cannot be refreshed safely, report that limitation. Verify the imported text is visible before confirming.
 
 Return the file path and verified Sources/Stickies state briefly. If a display interface is unavailable, the saved file is still useful; say what remains unverified.
 
