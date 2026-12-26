@@ -1,0 +1,6 @@
+interface:
+  display_name: "Post-it"
+  short_description: "Save a note for your future self"
+  default_prompt: "Use $fieldkit:post-it to save my next action and remaining steps in Stickies."
+policy:
+  allow_implicit_invocation: false

@@ -1,6 +1,6 @@
 # fieldkit
 
-Six skills for reviewing requests, drafts, work in progress, interfaces and account security. Each skill runs only when you explicitly select it or invoke it by name.
+Seven skills for reviewing requests, drafts, work in progress, interfaces and account security, and saving session notes. Each skill runs only when you explicitly select it or invoke it by name.
 
 [Download fieldkit 1.2.0 for ChatGPT](https://github.com/JavierPiedra/skills/releases/download/v1.2.0/fieldkit-1.2.0.zip) · [Install in Codex](#install-in-codex)
 
@@ -8,6 +8,7 @@ Six skills for reviewing requests, drafts, work in progress, interfaces and acco
 | --- | --- |
 | [`$fieldkit:confirm`](plugins/fieldkit/skills/confirm/SKILL.md) | Restates your request, checks the scope and waits for your reply before any work starts. |
 | [`$fieldkit:deslop`](plugins/fieldkit/skills/deslop/SKILL.md) | Edits selected text, a draft or the previous reply for clarity while keeping the author's voice and the limits of the evidence. |
+| [`$fieldkit:post-it`](plugins/fieldkit/skills/post-it/SKILL.md) | Creates or updates a user-authored session note in macOS Stickies. |
 | [`$fieldkit:skydive-review`](plugins/fieldkit/skills/skydive-review/SKILL.md) | Writes a tailored account security review for Skydive and tracks findings when you bring back the report. |
 | [`$fieldkit:status`](plugins/fieldkit/skills/status/SKILL.md) | Summarizes progress, blockers and next steps for a Codex session and the sessions it manages. |
 | [`$fieldkit:ui-audit`](plugins/fieldkit/skills/ui-audit/SKILL.md) | Reviews color hierarchy in a rendered screen, including accents, neutrals and visual focus. |
@@ -73,6 +74,12 @@ Here’s an example for a chat managing a fictional website launch.
 > $fieldkit:status Summarize the launch and include sessions on hold. Use existing reports only.
 
 The report states the goal, then lists **Done**, **Remaining** and **Suggested action**. A manager report adds **Session** and **Goal** for each workstream. It ends with one recommended next step or says when no action is needed. Asking for status does not authorize the suggested work.
+
+## Leave a note for your future self
+
+> $fieldkit:post-it Next action: Review the staging demo. Remaining steps: verify the iPhone flow; decide whether to approve the release.
+
+On a Mac with native computer use available, this saves or updates one note per session in Stickies. The skill preserves your wording and does not run the steps. Your notes stay in Stickies, not this repository.
 
 ## Audit a screen
 
