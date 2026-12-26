@@ -1,6 +1,6 @@
 interface:
   display_name: "Postit"
   short_description: "Save a note for your future self"
-  default_prompt: "Use $fieldkit:postit to save my next action and remaining steps in Stickies."
+  default_prompt: "Use $fieldkit:postit to save my next action and remaining steps as a session resource."
 policy:
   allow_implicit_invocation: false

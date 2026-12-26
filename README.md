@@ -8,7 +8,7 @@ Seven skills for reviewing requests, drafts, work in progress, interfaces and ac
 | --- | --- |
 | [`$fieldkit:confirm`](plugins/fieldkit/skills/confirm/SKILL.md) | Restates your request, checks the scope and waits for your reply before any work starts. |
 | [`$fieldkit:deslop`](plugins/fieldkit/skills/deslop/SKILL.md) | Edits selected text, a draft or the previous reply for clarity while keeping the author's voice and the limits of the evidence. |
-| [`$fieldkit:postit`](plugins/fieldkit/skills/postit/SKILL.md) | Creates or updates a user-authored session note in macOS Stickies. |
+| [`$fieldkit:postit`](plugins/fieldkit/skills/postit/SKILL.md) | Creates or updates a user-authored session note file in Codex Sources; optionally shows it in Stickies. |
 | [`$fieldkit:skydive-review`](plugins/fieldkit/skills/skydive-review/SKILL.md) | Writes a tailored account security review for Skydive and tracks findings when you bring back the report. |
 | [`$fieldkit:status`](plugins/fieldkit/skills/status/SKILL.md) | Summarizes progress, blockers and next steps for a Codex session and the sessions it manages. |
 | [`$fieldkit:ui-audit`](plugins/fieldkit/skills/ui-audit/SKILL.md) | Reviews color hierarchy in a rendered screen, including accents, neutrals and visual focus. |
@@ -79,7 +79,7 @@ The report states the goal, then lists **Done**, **Remaining** and **Suggested a
 
 > $fieldkit:postit Next action: Review the staging demo. Remaining steps: verify the iPhone flow; decide whether to approve the release.
 
-On a Mac with native computer use available, this saves or updates one note per session in Stickies. The skill preserves your wording and does not run the steps. Your notes stay in Stickies, not this repository.
+This saves or updates one text file in the current session's resource directory and makes it available in Codex Sources when supported. On macOS, it can additionally import that file into Stickies when requested. The skill preserves your wording and does not run the steps. Your notes stay in the session resources, not this repository.
 
 ## Audit a screen
 
