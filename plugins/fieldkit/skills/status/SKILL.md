@@ -21,9 +21,9 @@ For a single session, lead with the person's name when known and the actual link
 
 | Done | Remaining | Suggested action |
 |---|---|---|
-| What was delivered and verified | One unfinished task, including what blocks it if applicable | Who should do what next |
+| What was delivered and verified | Group related unfinished tasks and their blockers | Match each next action to its owner |
 
-For a manager, add **Session** and **Goal** columns to the same table. Give each unfinished task its own row when it needs a different action. Keep unrelated work out of the report.
+Use one row per session. For a manager, add **Session** and **Goal** columns to the same table, with one row for each managed session. Group its pending work and corresponding next actions within that row, preserving distinct blockers and owners. Keep unrelated work out of the report. If a decision requires separate approval, ask for it below the table rather than adding another row.
 
 For every pending item, include enough context for a reader with no project background to understand the issue, the verified outcome, and the concrete next step, without opening another session. State the owner and any decision needed when known.
 
